@@ -1,0 +1,58 @@
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="bill.css">
+<title>Bill generator</title>
+<body>
+<center><h1><u>Bill generator</u></h1></center>
+<pre>
+<tr align="center" border="2">
+<th> </th>
+<th>item</th>
+<th>cost</th>
+<th>Qty</th>
+<th>Amount</th>
+</tr>
+<tr>
+<td><input type="checkbox" id="Pench" value="Pen" onchange="toggle(this.id,this.value);"/></td>
+<td>Pen</td>
+<td>Rs.5/-</td>
+<td><input type="number" id="pen-qty" disabled onchange ="amt_update(this id);"/></td>
+<td><input type="text" id="pen-amt" disabled/></td>
+</tr>
+<tr>
+<td><input type="checkbox" id="Booknm" value="Book" onchange ="toggle(this.id,this.value);"/></td>
+<td>Book</td>
+<td>Rs.25/-</td>
+<td><input type="number" id="book-qty" disabled onchange="amt_update(this.id);"/></td>
+<td><input type="text" id="book-amt" disabled/></td>
+</tr>
+<tr>
+<td><input type="checkbox" id="Soapnm" value="Soap" onchange="toggle(this.id,this.value);"/></td>
+<td>Soap</td>
+<td>Rs.10/-</td>
+<td><input type="number" id="soap-qty" disabled onchange ="amt_update(this id);"/></td>
+<td><input type="text" id="soap-amt" disabled/></td>
+</tr>
+<tr>
+<td><input type="checkbox" id="Bagpnm" value="Bag" onchange="toggle(this.id,this.value);"/></td>
+<td>Bag</td>
+<td>Rs.200/-</td>
+<td><input type="number" id="bag-qty" disabled onchange ="amt_update(this id);"/></td>
+<td><input type="text" id="bag-amt" disabled/></td>
+</tr>
+</pre>
+</table>
+<tr align="center">
+<input type="button" id="gen" value="SUBMIT" onclick="generate_bill();/>
+<input type="button" id="clr" value="RESET" onclick="clear_all();/>
+<div id="all_total">
+Total Amount:<span id="tot"></span><br>
+CGST(8%):<span id="ctax"></span><br>
+SGST(8%):<span id="stax"></span><br>
+Grand Total:<span id="gtotal"></span><br>
+</div>
+<script src="bill2.js"></script>
+</body>
+</html>
+
+
